@@ -180,3 +180,6 @@ figcaption { margin-top: .52rem; font-size: .82rem; color: var(--muted); }
 .impact-note .impact-scope { margin-top: .95rem; font-size: .9rem; }
 .impact-note .button { margin-top: 1.3rem; }
 @media (max-width: 750px) { .impact-layout { grid-template-columns: 1fr; } }
+
+.hero h1 { font-size: clamp(2.45rem, 5.1vw, 5.35rem); text-wrap: balance; }
+@media (max-width: 640px) { .hero h1 { font-size: clamp(2.35rem, 9.2vw, 3.8rem); } }
