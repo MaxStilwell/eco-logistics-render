@@ -7,10 +7,5 @@ services:
     buildCommand: npm ci
     startCommand: npm start
     healthCheckPath: /health
-    envVars:
-      - key: RESEND_API_KEY
-        sync: false
-      - key: FORM_FROM
-        sync: false
-      - key: FORM_TO
-        sync: false
+    domains:
+      - ecologisticsgroup.co.uk
