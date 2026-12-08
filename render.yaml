@@ -9,3 +9,4 @@ services:
     healthCheckPath: /health
     domains:
       - ecologisticsgroup.co.uk
+      - www.ecologisticsgroup.co.uk
