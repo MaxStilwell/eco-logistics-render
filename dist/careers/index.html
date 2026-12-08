@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13251c">
+  <title>Careers | Eco Logistics Group</title>
+  <meta name="description" content="Apply to join Eco Logistics Group as a self-employed electric cargo rider in London. Previous courier and London cycling experience required.">
+  <link rel="canonical" href="https://ecologisticsgroup.co.uk/careers/">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/forms.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/" aria-label="Eco Logistics Group home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Eco Logistics<br>Group<span class="brand-dot">.</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/#capabilities">Capabilities</a>
+        <a href="/#vehicle">The CityQ</a>
+        <a href="/careers/" aria-current="page">Careers</a>
+        <a class="nav-contact" href="/contact/">Contact us</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-banner" aria-labelledby="careers-title">
+      <div class="shell page-banner-inner">
+        <div>
+          <p class="eyebrow">Careers</p>
+          <h1 id="careers-title">Join the<br><em>riding crew.</em></h1>
+          <p>Know London from the saddle? We’re looking for experienced couriers who want a new challenge on an electric cargo cycle.</p>
+          <a class="button" href="#apply">Apply to ride</a>
+        </div>
+        <figure class="banner-figure">
+          <img src="/depot.webp" width="1440" height="960" alt="Mockup of two smiling couriers beside a CityQ Pickup outside the shuttered arch at Unit 87 Cable Street" fetchpriority="high">
+          <figcaption>Depot mockup · Unit 87 Cable Street</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section shell form-layout" aria-label="Electric cargo rider opportunity and application">
+      <div class="role-details">
+        <p class="eyebrow">London · Self-employed</p>
+        <h2>Electric cargo rider</h2>
+        <p>You’ll ride local delivery and collection rounds, secure and handle parcels and reusable crates, and meet customers at handover.</p>
+        <h3>What you’ll bring</h3>
+        <ul class="detail-list">
+          <li>Previous courier or delivery rider experience.</li>
+          <li>Experience cycling in London and confidence riding safely in city traffic.</li>
+          <li>The ability to ride for extended periods and handle loads safely, with reasonable adjustments where needed.</li>
+          <li>Eligibility to work on a self-employed basis in the UK.</li>
+        </ul>
+        <h3>How you’ll earn</h3>
+        <p>We aim to offer competitive rates for completed work. There’s scope to earn more by taking on and completing more available work. We’ll explain rates and terms before you decide whether to take on a route.</p>
+        <a class="text-link" href="/contact/">Ask about the role or applying</a>
+      </div>
+      <form id="apply" class="site-form" action="/api/forms/application" method="post" enctype="multipart/form-data" data-site-form>
+        <h2>Apply with your CV</h2>
+        <div class="field">
+          <label for="candidate-name">Full name</label>
+          <input id="candidate-name" name="name" autocomplete="name" maxlength="100" required>
+        </div>
+        <div class="field">
+          <label for="candidate-email">Email address</label>
+          <input id="candidate-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </div>
+        <div class="field">
+          <label for="experience">Courier and London cycling experience</label>
+          <textarea id="experience" name="experience" rows="4" maxlength="1600" placeholder="Tell us about the routes or areas you’ve ridden in London." required></textarea>
+        </div>
+        <div class="field">
+          <label for="cv">Upload your CV</label>
+          <input id="cv" name="cv" type="file" accept=".pdf,application/pdf" aria-describedby="cv-note" required>
+          <p class="field-note" id="cv-note">PDF, up to 5 MB. Leave out passports, identity documents and bank details.</p>
+        </div>
+        <label class="check-field"><input type="checkbox" name="workEligibility" value="yes" required> <span>I’m eligible to work on a self-employed basis in the UK.</span></label>
+        <div class="form-trap" hidden><label>Leave blank <input name="website" autocomplete="off" tabindex="-1"></label></div>
+        <p class="field-note">We’ll use your details to review your application and get in touch. <a href="/contact/#privacy">How we handle your information</a>.</p>
+        <button class="button" type="submit" disabled>Send application</button>
+        <p class="form-status" role="status" aria-live="polite">Checking whether applications are open…</p>
+        <noscript><p class="field-note">Turn on JavaScript to send your application.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="/" aria-label="Eco Logistics Group home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Eco Logistics<br>Group<span class="brand-dot">.</span></span>
+      </a>
+      <div class="business-details">
+        <p class="footer-links"><a href="/careers/">Careers</a> <a href="/contact/">Contact us</a> <a href="/contact/#privacy">Privacy</a></p>
+        <p>Eco Logistics Group Ltd · Registered in England and Wales · Company no. <a href="https://find-and-update.company-information.service.gov.uk/company/17587545">17587545</a></p>
+        <p>Registered office 27 Thorndike Close, London SW10 0ST</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
