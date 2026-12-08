@@ -61,7 +61,7 @@ export function createApp({ env = process.env, sendRequest = fetch } = {}) {
       return response.status(400).json({ message: 'Please enter your name, a valid email address and a message.' });
     }
     return deliver(response, {
-      subject: 'Website enquiry',
+      subject: 'Delivery opportunity',
       reply_to: email,
       text: `Name: ${name}\nEmail: ${email}\n\n${message}`
     });
@@ -80,7 +80,7 @@ export function createApp({ env = process.env, sendRequest = fetch } = {}) {
       return response.status(400).json({ message: 'Please upload a valid PDF CV of up to 5 MB.' });
     }
     return deliver(response, {
-      subject: 'Electric cargo rider application',
+      subject: 'Job application',
       reply_to: email,
       text: `Name: ${name}\nEmail: ${email}\nConfirmed eligible to work on a self-employed basis in the UK.\n\n${experience}`,
       attachments: [{ filename: 'rider-cv.pdf', content: cv.buffer.toString('base64') }]

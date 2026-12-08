@@ -160,3 +160,5 @@ figcaption { margin-top: .52rem; font-size: .82rem; color: var(--muted); }
 .rider-callout .button, .coverage .button { background: #244633; color: #fffdf7; margin-top: 1.3rem; }
 .rider-callout .button:hover, .coverage .button:hover { background: #356047; }
 @media (max-width: 680px) { .coverage-layout { grid-template-columns: 1fr; } }
+
+.hero-inner > .hero-service-facts { margin-top: .85rem; font-size: 1rem; }
