@@ -162,3 +162,21 @@ figcaption { margin-top: .52rem; font-size: .82rem; color: var(--muted); }
 @media (max-width: 680px) { .coverage-layout { grid-template-columns: 1fr; } }
 
 .hero-inner > .hero-service-facts { margin-top: .85rem; font-size: 1rem; }
+
+.impact-section { background: var(--light); padding-block: clamp(3.25rem, 7vw, 6rem); }
+.impact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .75fr); gap: clamp(1.75rem, 5vw, 5rem); align-items: center; }
+.impact-evidence h2 { max-width: 12ch; }
+.impact-stats { margin-top: 1.65rem; display: grid; grid-template-columns: .75fr 1.25fr; gap: 1.15rem; }
+.impact-stats > div { border-top: 1px solid var(--line); padding-top: 1rem; }
+.impact-stats strong { display: block; color: #28513a; font: 750 clamp(1.55rem, 3.15vw, 3rem)/1.1 var(--display-font); letter-spacing: -.032em; }
+.impact-stats strong span { font-size: .8em; }
+.impact-stats p { margin-top: .45rem; color: var(--muted); line-height: 1.46; }
+.impact-source { margin-top: 1.15rem; color: var(--muted); font-size: .9rem; }
+.impact-source a { text-underline-offset: .19em; }
+.impact-note { background: #244633; color: #fffdf7; border-radius: .65rem; padding: clamp(1.4rem, 3.5vw, 3rem); }
+.impact-note h3 { font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.16; }
+.impact-note p { margin-top: .55rem; color: #e7ede1; }
+.impact-note blockquote { margin: 1rem 0 0; border-inline-start: 2px solid #bfd6ad; padding-inline-start: 1rem; font-size: clamp(1.12rem, 1.8vw, 1.5rem); line-height: 1.4; }
+.impact-note .impact-scope { margin-top: .95rem; font-size: .9rem; }
+.impact-note .button { margin-top: 1.3rem; }
+@media (max-width: 750px) { .impact-layout { grid-template-columns: 1fr; } }
